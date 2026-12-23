@@ -1,0 +1,17 @@
+gpu,provider,usd_per_gpu_hour,note,source_url,date_read
+H100,Vast.ai,1.60,"Marketplace, lowest offer for H100 SXM; median $2.95",https://vast.ai/pricing,2026-12-23
+H100,RunPod,4.39,"On-demand Pod, H100 SXM",https://www.runpod.io/pricing,2026-12-23
+H100,DigitalOcean,4.41,On-demand GPU Droplet,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-23
+H100,Nebius,4.50,"On-demand, HGX H100",https://nebius.com/prices,2026-12-23
+H100,Lambda,4.59,"On-demand, 8-GPU instance ($4.89 for 1 GPU)",https://lambda.com/pricing,2026-12-23
+H100,CoreWeave,8.07,"On-demand, 8-GPU node only ($64.56 per node)",https://www.coreweave.com/pricing,2026-12-23
+H200,Vast.ai,3.29,"Marketplace, lowest offer; median $4.21",https://vast.ai/pricing,2026-12-23
+H200,DigitalOcean,4.47,On-demand GPU Droplet,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-23
+H200,RunPod,5.29,On-demand Pod,https://www.runpod.io/pricing,2026-12-23
+H200,Nebius,5.40,"On-demand, HGX H200",https://nebius.com/prices,2026-12-23
+H200,CoreWeave,8.14,"On-demand, 8-GPU node only ($65.12 per node)",https://www.coreweave.com/pricing,2026-12-23
+B200,Vast.ai,7.15,"Marketplace, lowest offer; median $7.50",https://vast.ai/pricing,2026-12-23
+B200,Lambda,7.69,"On-demand, 8-GPU instance ($7.99 for 1 GPU)",https://lambda.com/pricing,2026-12-23
+B200,Nebius,8.50,"On-demand, HGX B200",https://nebius.com/prices,2026-12-23
+B200,RunPod,8.99,On-demand Pod,https://www.runpod.io/pricing,2026-12-23
+B200,CoreWeave,14.38,"On-demand, 8-GPU node only ($115.04 per node)",https://www.coreweave.com/pricing,2026-12-23
